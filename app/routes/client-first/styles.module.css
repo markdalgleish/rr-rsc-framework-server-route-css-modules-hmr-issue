@@ -1,0 +1,7 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  padding: 50px;
+  font-family: sans-serif;
+  background-color: papayawhip;
+}
